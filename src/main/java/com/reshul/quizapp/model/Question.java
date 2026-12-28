@@ -1,4 +1,4 @@
-package com.reshul.quizapp;
+package com.reshul.quizapp.model;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
